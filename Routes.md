@@ -62,6 +62,6 @@ Test the previous route again to make sure it still works and is as you set prev
 
 Did everything work as expected? Congratulations, you have just created routes for your application!
 
-### Additional Task
+## Additional Task
 
 Using what you have learned here, create some more routes for your application/website as practice, and test them all to make sure they all work as expected.
