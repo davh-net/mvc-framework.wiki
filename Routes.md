@@ -7,12 +7,14 @@ To keep things organised, let's create a file called `routes.php` to hold all th
 Inside the routes.php file, use the `route` class at the top.
 
 ```php
+// Use the route class from the framework.
 use davh_net\mvc_framework\route;
 ```
 
 Add a route to the router with the first parameter being the method, second parameter being the path (leave blank to use root of application), then a closure containing an echo statement with some text to output to the user.
 
 ```php
+// Create and add a route to the router with some text to output.
 $router->add( new route( 'GET', '', function() {
 	echo "Hello World!";
 } ) );
@@ -21,6 +23,7 @@ $router->add( new route( 'GET', '', function() {
 Inside the init.php file, after you have retrieved the router instance from the app class, require_once the file you just created (using the __DIR__ constant here will help get the path right as it gets the full path to the current directory where the init.php file resides).
 
 ```php
+// Require once the routes file.
 require_once __DIR__ . '/routes.php';
 ```
 
