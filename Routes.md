@@ -29,17 +29,17 @@ require_once __DIR__ . '/routes.php';
 
 Congratulations, your first route has been created!
 
-### Test It
+## Test It
 
 Upload the files to the server or run them in local server to see if everything works as expected.
 
 **Expected Result:** the text defined in the echo statement inside the route's closure function should be displayed in the browser.
 
-## Create Additional Routes
+### Create Additional Routes
 
 Most of the work has now been done, and hopefully the test was successful for you and you were able to see the result you expected, but having just one route isn't much fun. Let's add more!!!
 
-### The About Route
+## The About Route
 
 Create a route for an about page to learn more about the site or app.
 
