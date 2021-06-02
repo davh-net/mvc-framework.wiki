@@ -29,8 +29,39 @@ require_once __DIR__ . '/routes.php';
 
 Congratulations, your first route has been created!
 
-## Test It
+### Test It
 
 Upload the files to the server or run them in local server to see if everything works as expected.
 
 **Expected Result:** the text defined in the echo statement inside the route's closure function should be displayed in the browser.
+
+## Create Additional Routes
+
+Most of the work has now been done, and hopefully the test was successful for you and you were able to see the result you expected, but having just one route isn't much fun. Let's add more!!!
+
+### The About Route
+
+Create a route for an about page to learn more about the site or app.
+
+Inside the routes.php file, add another route to the router as follows. Note that the second parameter has now changed to `about`, and the echo now contains different text. You can make both of these as you wish, or just copy from below.
+
+```php
+// The About Route
+$router->add( new route( 'GET', 'about', function() {
+	echo "This is the about route!";
+} ) );
+```
+
+## Test It
+
+Upload your changes to the remote or local server, then in your browser go to the web address where the app is hosted but instead of accessing the path from the previous route, put a slash then the path you set as the second parameter above.
+
+**Expected Result:** the text defined in the echo statement inside the route's closure function should be displayed in the browser.
+
+Test the previous route again to make sure it still works and is as you set previously.
+
+Did everything work as expected? Congratulations, you have just created routes for your application!
+
+### Additional Task
+
+Using what you have learned here, create some more routes for your application/website as practice, and test them all to make sure they all work as expected.
