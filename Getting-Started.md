@@ -21,6 +21,19 @@ $path = isset( $_GET['path'] ) ? $_GET['path'] : "";
 $router->route( $_SERVER['REQUEST_METHOD'], $path )->execute();
 ```
 
-Lastly, go into your web accessible folder (e.g. public) and create an index.php file and require_once the autoload file from the framework, and the above init file.
+Next, go into your web accessible folder (e.g. public) and create an index.php file and require_once the autoload file from the framework, and the above init file.
+
+Lastly, create a .htaccess file next to the index.php file you created above and put in the following code so the request path gets routed correctly. (Make sure to update the path get variable to the one you used in the init code above.)
+
+```apache
+<IfModule mod_rewrite.c>
+	RewriteEngine on
+	
+	RewriteCond %{REQUEST_FILENAME} !-l
+	RewriteCond %{REQUEST_FILENAME} !-d
+	RewriteCond %{REQUEST_FILENAME} !-f
+	RewriteRule ^(.*)$ index.php?path=$1 [L,QSA]
+</IfModule>
+```
 
 Congratulations, you have just finished installing and setting up the framework!
