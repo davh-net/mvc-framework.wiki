@@ -11,7 +11,7 @@ Inside the routes.php file, use the `route` class at the top.
 use davh_net\mvc_framework\route;
 ```
 
-Add a route to the router with the first parameter being the method, second parameter being the path (leave blank to use root of application), then a closure containing an echo statement with some text to output to the user.
+Add a route to the router with the first parameter being the method, second parameter being the path (leave blank to use root of application, or define your own without leading or trailing slash), then a closure containing an echo statement with some text to output to the user.
 
 ```php
 // Create and add a route to the router with some text to output.
